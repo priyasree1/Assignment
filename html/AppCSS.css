@@ -1,0 +1,98 @@
+
+body {
+      font-family: Arial, sans-serif;
+      /* background: #e6b5e6; */
+      /* background: linear-gradient(to right, #a8edea, #fed6e3); */
+
+      background: linear-gradient(to right, #a8edea 0%, #fed6e3 50%, #a8edea 100%);
+
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      color: black;
+      width: 50%;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    #color{
+      background-color: #a8edea;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+    fieldset {
+      margin-bottom: 20px;
+      border: 2px solid #101214;
+      border-radius: 8px;
+      padding: 15px;
+    }
+    legend {
+      font-weight: bold;
+      color: #680343;
+    }
+    label {
+      display: block;
+      margin: 8px 0 4px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;  /* ensures padding + border don’t shrink width */
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #100606;
+  border-radius: 5px;
+}
+
+    /* input, select, textarea {
+      width: 95%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 1px solid #100606;
+      border-radius: 5px;
+    } */
+    textarea {
+      resize: vertical;
+    }
+    button {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      background: #3d012f;
+      color: #fff;
+      border: none;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    .error {
+      color: red;
+      font-size: 14px;
+    }
+  #col1{
+    background-color:rgb(245, 226, 242);
+    
+  }
+  #col2{
+    background-color:rgb(239, 240, 243) ;
+  }
+  #col3{
+    background-color:rgb(245, 226, 242) ;
+  }
+  #col4{
+    background-color:rgb(239, 240, 243); 
+  }
+    
+
+
+   
